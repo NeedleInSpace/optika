@@ -1,0 +1,155 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    interpolate-size: allow-keywords;
+  }
+}
+
+body {
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  overflow-wrap: break-word;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  text-wrap: balance;
+}
+
+#root,
+#__next {
+  isolation: isolate;
+}
+
+body,
+main {
+  height: 100dvh;
+  width: 100dvw;
+  background: oklch(92.9% 0.013 255.508);
+}
+
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.text {
+  border: 8px solid oklch(44.6% 0.03 256.802);
+  border-radius: 32px 32px 0 0;
+  color: oklch(44.6% 0.03 256.802);
+  padding: 2px 3rem;
+  font-family: 'Oswald', sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 6rem;
+  position: absolute;
+  top: 40px;
+}
+
+.goggles {
+  display: flex;
+  justify-content: space-between;
+  gap: 64px;
+  position: relative;
+}
+
+.sector {
+  border-radius: 50%;
+  background-image: linear-gradient(
+      0deg,
+      transparent 50%,
+      oklch(44.6% 0.03 256.802) 50%
+    ),
+    linear-gradient(270deg, oklch(44.6% 0.03 256.802) 50%, transparent 50%);
+  position: absolute;
+  width: 320px;
+  height: 320px;
+  left: -10px;
+  top: -10px;
+}
+
+.slice {
+  border-radius: 50%;
+  background-color: oklch(26.8% 0.007 34.298);
+  background-image: linear-gradient(
+      45deg,
+      transparent 50%,
+      oklch(92.9% 0.013 255.508) 50%
+    ),
+    linear-gradient(0deg, oklch(92.9% 0.013 255.508) 50%, transparent 50%);
+  position: absolute;
+  width: 340px;
+  height: 340px;
+  left: -20px;
+  top: -20px;
+}
+
+.eye {
+  position: relative;
+}
+
+.lens {
+  position: relative;
+  border: 12px solid oklch(55.4% 0.046 257.417);
+  border-radius: 9999px;
+  width: 300px;
+  height: 300px;
+  background: oklch(21% 0.034 264.665);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0px 0px 8px 0px rgba(34, 60, 80, 0.8);
+}
+
+.pupil {
+  border-radius: 9999px;
+  background: oklch(63.7% 0.237 25.331);
+  width: 32px;
+  height: 32px;
+  box-shadow: 0px 0px 24px 8px oklch(50.5% 0.213 27.518);
+}
